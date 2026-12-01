@@ -6,11 +6,14 @@ Setup is the quiet beginning of the Eidolon family. Hearth installs the system, 
 
 ## Install
 
-The easiest way is the Eidolon plugin from Hearth, which carries Setup with it. Type this in Claude Code:
+The easiest way is the Eidolon plugin from Hearth, which carries Setup with it. Type these two lines in Claude Code, one at a time:
 
 ```
-/plugin install eidolon --marketplace eidolonofficial/Hearth
+/plugin marketplace add eidolonofficial/Hearth
+/plugin install eidolon@hearth
 ```
+
+Or, in a terminal, one line does both (Claude Code 2.1.292 or later): `claude plugin install eidolon --marketplace eidolonofficial/Hearth`.
 
 Then run `/eidolon:setup` (or `/setup`, when no other skill uses that name).
 
