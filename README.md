@@ -6,11 +6,21 @@ Setup is the quiet beginning of the Eidolon family. Hearth installs the system, 
 
 ## Install
 
+The easiest way is the Eidolon plugin from Hearth, which carries Setup with it. Type this in Claude Code:
+
+```
+/plugin install eidolon --marketplace eidolonofficial/Hearth
+```
+
+Then run `/eidolon:setup` (or `/setup`, when no other skill uses that name).
+
+To install Setup on its own instead:
+
 ```sh
 git clone https://github.com/eidolonofficial/eidolon-setup.git ~/.claude/skills/setup
 ```
 
-Or copy the folder to `~/.claude/skills/setup`, or to `.claude/skills/setup` inside one project. On Windows PowerShell, use `$HOME` in place of `~`. Then run `/setup` in Claude Code.
+Or copy the folder to `~/.claude/skills/setup`, or to `.claude/skills/setup` inside one project. On Windows PowerShell, use `$HOME` in place of `~`. Then run `/setup` in Claude Code. Keep one copy: a copy in your user folder wins over a project copy with the same name.
 
 ## What it asks
 
@@ -39,7 +49,7 @@ Setup picks the smallest sufficient set of installed skills: explicit user choic
 
 ## Limits
 
-Setup is an instruction skill. It installs no memory server, hook or security service; Eidolon's installer provides hooks where needed.
+Setup is an instruction skill. It installs no memory server, hook or security service. Eidolon generates the safety rules a person asks for, and its example guard pack is something you opt into.
 
 ## Verify
 
